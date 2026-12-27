@@ -1,0 +1,41 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.modal.toml
+credentials.json
+*.pem
+*.key
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Private media and generated experiments
+/data/
+/runs/
+/checkpoints/
+/artifacts/
+/mlruns/
+/mlartifacts/
+/mlflow.db*
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+
+# Private phone media anywhere, in either case. Force-add approved synthetic fixtures.
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[hH][eE][iI][cC]
+
+# Local development
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+.DS_Store

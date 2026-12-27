@@ -1,0 +1,13 @@
+{
+  "suite": "moments",
+  "convention": "One scalar color channel, no gamma transform. Each pair is [effective_alpha, color] in front-to-back order. Apply remaining transmittance to the background. Return [mean, raw_variance].",
+  "cases": [
+    {"id":"empty","layers":[],"background":0.3},
+    {"id":"half_white","layers":[[0.5,1]],"background":0},
+    {"id":"uniform","layers":[[0.6,0.25],[0.9,0.25]],"background":0.25},
+    {"id":"front_occludes","layers":[[1,0.8],[0.7,0.5]],"background":0},
+    {"id":"colored_bg","layers":[[0.5,1],[0.5,0]],"background":0.5},
+    {"id":"reverse","layers":[[0.5,0],[0.5,1]],"background":0.5},
+    {"id":"transparent","layers":[[0,1]],"background":0.7}
+  ]
+}

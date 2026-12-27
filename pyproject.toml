@@ -1,0 +1,18 @@
+[project]
+name = "world-model"
+version = "0.0.0"
+description = "Step off the filmed path of a paused phone video and return to the same frame"
+requires-python = "==3.12.*"
+dependencies = ["numpy==2.5.5"]
+
+[dependency-groups]
+dev = ["pytest==9.2.0"]
+
+# Local CPU environment only. Torch, CUDA and gsplat belong to the separate A1 GPU environment.
+[tool.uv]
+package = false
+python-preference = "only-managed"
+
+[tool.pytest.ini_options]
+testpaths = ["worker/tests"]
+addopts = "--strict-markers"

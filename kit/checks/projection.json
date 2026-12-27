@@ -1,0 +1,13 @@
+{
+  "suite": "projection",
+  "convention": "Pixel units, camera right, down, forward. Column vectors. R_wc maps camera-local directions into world. C_world is camera center. All lengths are meters. No distortion. Return null when camera Z is not positive. Do not clip to image bounds.",
+  "cases": [
+    {"id":"center", "K":[[800,0,320],[0,800,240],[0,0,1]], "R_wc":[[1,0,0],[0,1,0],[0,0,1]], "C_world":[0,0,0], "X_world":[0,0,2]},
+    {"id":"near", "K":[[800,0,320],[0,800,240],[0,0,1]], "R_wc":[[1,0,0],[0,1,0],[0,0,1]], "C_world":[0.1,0,0], "X_world":[0,0,2]},
+    {"id":"far", "K":[[800,0,320],[0,800,240],[0,0,1]], "R_wc":[[1,0,0],[0,1,0],[0,0,1]], "C_world":[0.1,0,0], "X_world":[0,0,4]},
+    {"id":"off_axis", "K":[[600,0,311],[0,900,228],[0,0,1]], "R_wc":[[1,0,0],[0,1,0],[0,0,1]], "C_world":[1,2,0], "X_world":[1.5,1.5,3]},
+    {"id":"turn_right", "K":[[800,0,320],[0,700,240],[0,0,1]], "R_wc":[[0,0,1],[0,1,0],[-1,0,0]], "C_world":[1,2,3], "X_world":[5,2.4,3.8]},
+    {"id":"on_plane", "K":[[800,0,320],[0,800,240],[0,0,1]], "R_wc":[[1,0,0],[0,1,0],[0,0,1]], "C_world":[0,0,2], "X_world":[1,0,2]},
+    {"id":"behind", "K":[[800,0,320],[0,800,240],[0,0,1]], "R_wc":[[1,0,0],[0,1,0],[0,0,1]], "C_world":[0,0,0], "X_world":[0,0,-2]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "run_id": null, "task": null, "baseline_run": null,
+  "hypothesis": null, "single_change": null, "decision_rule": null,
+  "git_commit": null, "dirty_patch_digest": null,
+  "dataset_version": null, "split_digest": null, "source_ids": [],
+  "target_ids": [], "evaluator_revision": null, "config_digest": null,
+  "seed": null, "renderer_build": null, "precision": null,
+  "gpu": null, "image_digest": null, "resolution": null,
+  "limits": {"runs": null, "steps": null, "timeout_s": null, "gpu_count": null, "max_spend_usd": null},
+  "actual": {"wall_s": null, "gpu_s": null, "peak_vram_mib": null, "cost_usd": null},
+  "metrics": {}, "n_requested": null, "n_scored": null, "failures": [],
+  "artifacts": [], "decision": null, "next_question": null
+}
