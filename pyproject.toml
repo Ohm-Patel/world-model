@@ -15,4 +15,5 @@ python-preference = "only-managed"
 
 [tool.pytest.ini_options]
 testpaths = ["worker/tests"]
+pythonpath = ["."]
 addopts = "--strict-markers"
